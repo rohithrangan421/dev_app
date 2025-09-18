@@ -1,0 +1,23 @@
+<div class="timesheet-calendar-1">
+  <!-- Vue will mount here -->
+  <div id="timesheet_calendar_app"></div>
+
+  <!-- Minimal styles for the grid and pills -->
+  <style>
+    .ts-toolbar{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:12px}
+    .ts-toolbar .title{font-weight:600;font-size:16px}
+    .ts-grid{overflow:auto}
+    table.ts-table{width:100%;border-collapse:separate;border-spacing:0}
+    table.ts-table th,table.ts-table td{border:1px solid #e5e7eb;padding:6px;vertical-align:top}
+    table.ts-table thead th{position:sticky;top:0;background:#f7f7f7;z-index:1}
+    .emp-cell{min-width:220px}
+    .sticky-col{position:sticky;left:0;background:#fff;z-index:2}
+    .shift-pill{border-radius:10px;padding:6px 8px;font-size:12px;line-height:1.2;display:inline-block;border:1px solid rgba(0,0,0,.08)}
+    .pill-blue{background:#e8f0fe;border-color:#c3d4fd}
+    .pill-red{background:#fde8e8;border-color:#f9c2c2}
+    .pill-green{background:#e7f8ee;border-color:#bde9ce}
+    .shift-pill .time{font-size:11px;opacity:.75}
+    .small-muted{font-size:11px;color:#6b7280}
+    .avatar{width:28px;height:28px;border-radius:50%;object-fit:cover;margin-right:8px}
+  </style>
+</div>

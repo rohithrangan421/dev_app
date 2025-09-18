@@ -1,0 +1,20 @@
+{
+ "content": null,
+ "creation": "2025-08-19 12:59:38.357518",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "calender",
+ "idx": 0,
+ "modified": "2025-08-20 10:40:37.224349",
+ "modified_by": "Administrator",
+ "module": "dev",
+ "name": "shift_calendar",
+ "owner": "Administrator",
+ "page_name": "shift_calendar",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "shift calender"
+}

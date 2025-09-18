@@ -1,0 +1,20 @@
+{
+ "content": null,
+ "creation": "2025-08-20 10:02:33.821912",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "calender",
+ "idx": 0,
+ "modified": "2025-08-20 10:02:33.821912",
+ "modified_by": "Administrator",
+ "module": "dev",
+ "name": "timesheet-calendar",
+ "owner": "Administrator",
+ "page_name": "timesheet-calendar",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Timesheet Calendar Page"
+}

@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2025-08-24 14:09:26.524910",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-08-24 14:09:26.524910",
+ "modified_by": "Administrator",
+ "module": "dev",
+ "name": "employee-sheet",
+ "owner": "Administrator",
+ "page_name": "employee-sheet",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "employee"
+}
